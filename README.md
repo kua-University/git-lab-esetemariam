@@ -1,2 +1,1 @@
-# git-lab-esetemariam
-KUA SEC Lab 1 - Git and GitHub practice
+# My First Repository
